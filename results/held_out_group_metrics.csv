@@ -1,0 +1,6 @@
+sequencing_group,group_label,balanced_accuracy,younger_correct,younger_total,older_correct,older_total
+161103-SE75,Group A,0.577380952381,4,7,7,12
+170102-SE75,Group B,0.625,1,4,1,1
+170302-SE75,Group C,0.5625,7,8,1,4
+170803-SE75,Group D,0.657142857143,5,7,3,5
+All groups,Pooled,0.59965034965,17,26,12,22

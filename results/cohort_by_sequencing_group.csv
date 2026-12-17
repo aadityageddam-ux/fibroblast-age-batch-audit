@@ -1,0 +1,11 @@
+sequencing_group,younger_age_20_to_49,older_age_60_or_above,included_in_main_analysis
+160615-SE50,0,10,False
+160615-SE75,0,8,False
+160617-SE50,0,2,False
+161025-SE75,0,11,False
+161031-SE75,8,0,False
+161103-SE75,7,12,True
+170102-SE75,4,1,True
+170302-SE75,8,4,True
+170802-SE75,0,3,False
+170803-SE75,7,5,True

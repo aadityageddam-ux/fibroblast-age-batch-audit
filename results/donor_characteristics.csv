@@ -1,0 +1,4 @@
+age_group,donors,female_n,female_percent,male_n,male_percent,min_age,median_age,max_age
+Younger (20–49),26,10,38.4615384615,16,61.5384615385,20,29,39
+Older (60+),22,8,36.3636363636,14,63.6363636364,60,67,82
+All donors,48,18,37.5,30,62.5,20,37,82

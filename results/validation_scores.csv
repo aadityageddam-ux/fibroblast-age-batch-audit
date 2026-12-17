@@ -1,0 +1,3 @@
+design,balanced_accuracy,younger_correct,younger_total,older_correct,older_total,distinct_donors,validation_repetitions,minimum_repetition_score,maximum_repetition_score
+Random donor splits,0.721328671329,93,130,80,110,48,5,0.706293706294,0.748251748252
+Whole sequencing groups held out,0.59965034965,17,26,12,22,48,1,0.59965034965,0.59965034965

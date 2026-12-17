@@ -1,0 +1,64 @@
+{
+  "public_sources": {
+    "GSE113957_fpkm.txt.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE113nnn/GSE113957/suppl/GSE113957_fpkm.txt.gz",
+      "sha256": "999c9d720ff7f0dfe59675f347803d3a0181231313aace2f8406f08528aa123d"
+    },
+    "GSE113957_family.soft.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE113nnn/GSE113957/soft/GSE113957_family.soft.gz",
+      "sha256": "041e5adfd00beb232d0e73503bfd8f51a0b5018e3849b7a5143e608aac6a86f4"
+    },
+    "MetaDataSheet.csv": {
+      "url": "https://raw.githubusercontent.com/jasongfleischer/Predicting-age-from-the-transcriptome-of-human-dermal-fibroblasts/master/MetaDataSheet.csv",
+      "sha256": "e47638181bf666b20dfd3d2e9e868d034b602008c97338da18030ea0d0b72522"
+    }
+  },
+  "data_quality": {
+    "expression_rows": 27142,
+    "matched_samples": 143,
+    "apparently_healthy_samples": 133,
+    "progeria_samples": 10,
+    "duplicate_or_missing_transcript_ids": 0,
+    "missing_or_non_numeric_expression_values": 0,
+    "infinite_expression_values": 0,
+    "negative_expression_values": 0,
+    "autosomal_transcript_rows": 25862,
+    "main_analysis_donors": 48,
+    "profiles_flagged_for_review": 1,
+    "donors_excluded_for_profile_flags": 0
+  },
+  "within_group_shuffle_test": {
+    "donor_pairs": 155,
+    "sequencing_groups": 4,
+    "observed_older_higher_with_half_credit_for_ties": 99.0,
+    "observed_fraction_older_higher": 0.6387096774193548,
+    "shuffles": 999,
+    "shuffle_mean": 0.4973683360780135,
+    "shuffle_2_5_percentile": 0.2709677419354839,
+    "shuffle_97_5_percentile": 0.7354838709677419,
+    "shuffle_scores_at_least_observed": 121,
+    "one_sided_p_value": 0.122
+  },
+  "model": {
+    "method": "L2-regularized logistic regression (liblinear)",
+    "C": 0.01,
+    "class_weight": "balanced",
+    "random_split_seeds": [
+      12,
+      34,
+      56,
+      78,
+      90
+    ],
+    "shuffle_seed": 20261209,
+    "minimum_fpkm": 1.0,
+    "minimum_training_fraction": 0.3
+  },
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.9.1",
+    "threadpoolctl": "3.7.0"
+  }
+}
