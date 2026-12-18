@@ -61,13 +61,15 @@ cd fibroblast-age-batch-audit
 uv run --locked python reproduce.py
 ```
 
-The workflow downloads the three public input files, reruns the analysis, and generates plots and numerical tables. The initial run includes 999 permutations across the four sequencing groups, so it may take several minutes. Downloaded inputs are cached in `data/`. The workflow can use an existing cache and separate output directories:
+The workflow downloads the three public input files, reruns the analysis, and generates plots and numerical tables. It includes 999 permutations across the four sequencing groups. The full verification run took about 16 minutes on a Windows laptop after package installation. Downloaded inputs are cached in `data/`. The workflow can use an existing cache and separate output directories:
 
 ```bash
 uv run --locked python reproduce.py --data-dir PATH_TO_DATA --output-dir results/reproduced --figures-dir figures/reproduced
 ```
 
 Source URLs, SHA-256 hashes, model parameters, random seeds, and software versions are recorded in [analysis_summary.json](results/analysis_summary.json). The four analysis panels displayed in this repository are extracted directly from the submitted PDF. Reruns generate equivalent data-driven plots in `figures/reproduced/`, preserving the archived paper panels. The report also includes an adapted background figure from Gill et al. (2022), credited in its caption.
+
+**Reproduction check:** A clean locked environment downloaded the original data files with matching SHA-256 hashes and regenerated all ten archived numerical result files byte-for-byte.
 
 ### Output files
 
